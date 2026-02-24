@@ -1,0 +1,17 @@
+[
+    {
+        "Account Number": 1,
+        "Owner": "kyubi",
+        "Balance": 0
+    },
+    {
+        "Account Number": 2,
+        "Owner": "james",
+        "Balance": 1000.0
+    },
+    {
+        "Account Number": "gwapo",
+        "Owner": 1,
+        "Balance": 200.0
+    }
+]
